@@ -1,7 +1,7 @@
 
 <div align="center">
 
-  <img src="assets/workstation.gif" width="100%" alt="Animated developer workstation" />
+  <img src="assets/github_baner.gif" width="100%" alt="Animated developer workstation" />
 
   <h1>Mateo Sheme</h1>
 
