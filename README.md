@@ -1,7 +1,7 @@
 
 <div align="center">
 
-  <img src="assets/workstation.gif" width="100%" alt="Animated developer workstation" />
+  <img src="assets/github_baner.gif" width="100%" alt="Animated developer workstation" />
 
   <h1>Mateo Sheme</h1>
 
@@ -56,6 +56,7 @@ mateo@homelab:~$ _
 ![Proxmox](https://img.shields.io/badge/Proxmox-181818?style=for-the-badge&logo=proxmox&logoColor=FF8500)
 ![Nginx](https://img.shields.io/badge/Nginx-181818?style=for-the-badge&logo=nginx&logoColor=FF8500)
 ![Cloudflare](https://img.shields.io/badge/Cloudflare-181818?style=for-the-badge&logo=cloudflare&logoColor=FF8500)
+![Ansible](https://img.shields.io/badge/Ansible-181818?style=for-the-badge&logo=ansible&logoColor=FF8500)
 
 ## 🟠 Databases & Tools
 
@@ -63,7 +64,6 @@ mateo@homelab:~$ _
 ![SQL Server](https://img.shields.io/badge/SQL_Server-181818?style=for-the-badge&logoColor=FF8500)
 ![Git](https://img.shields.io/badge/Git-181818?style=for-the-badge&logo=git&logoColor=FF8500)
 ![GitHub](https://img.shields.io/badge/GitHub-181818?style=for-the-badge&logo=github&logoColor=FF8500)
-![Ansible](https://img.shields.io/badge/Ansible-181818?style=for-the-badge&logo=ansible&logoColor=FF8500)
 
 ---
 
